@@ -56,6 +56,6 @@ $ make posix_sitl_default gazebo
 
 You should be seeing a sitl simulation in gazebo, but this is not what we want as it's not within ROS, so kill it and then...
 
-``$roslaunch px4_bringup test_simulate.launch``
+``$ roslaunch px4_bringup test_simulate.launch``
 
 Congratulations, you have it all running!
