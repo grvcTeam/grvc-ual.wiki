@@ -9,13 +9,14 @@ In order to use **grvc-ual**, you need a working installation of **ROS Kinetic**
 ### Installing dependencies
 
 Before you can actually install the project, you need to install the following dependencies.
+
 * Mavros for the back end communication with Pixhawk:
 
-``$ sudo apt-get install ros-kinetic-mavros ros-kinetic-mavros-extras``
+   ``$ sudo apt-get install ros-kinetic-mavros ros-kinetic-mavros-extras``
 
 * If you want to use the joystick:
 
-``$ sudo apt-get install ros-kinetic-joy``
+   ``$ sudo apt-get install ros-kinetic-joy``
 
 ### Creating your workspace
 The first thing you need for this is a catkin workspace. If you already have a workspace you wish to use to build the packages, skip to "Downloading the source". If not, follow the instructions in [Create a ROS Workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).
@@ -24,32 +25,31 @@ We will assume you are creating your workspace in the **~/catkin_ws** folder.
 
 ### Downloading the source
 
-The grvc-ual repository contains a folder with a set of packages. These packages need to reside in the src folder of your catkin workspace. To clone the repository into the right place:
+The **grvc-ual** repository contains a folder with a set of packages. These packages need to reside in the src folder of your catkin workspace. You will also need packages from **grvc-utils**. To clone the repositories into the right place:
 
-    $ cd ~/catkin_ws/src
-    $ git clone https://github.com/grvcTeam/grvc-ual.git
-
-As a result, you should have a the repository in the path "~/catkin_ws/src/grvcQuadrotor"
+```
+$ cd ~/catkin_ws/src
+$ git clone https://github.com/grvcTeam/grvc-utils.git
+$ git clone https://github.com/grvcTeam/grvc-ual.git
+```
 
 ### Support simulation and SITL
 
-If you intend to use Software in the loop with PX4 (for example, to simulate in gazebo), you also need a custom flavour of PX4. To clone it with all its submodules:
+If you intend to use software in the loop with PX4 (for example, to simulate in gazebo), you also need the PX4 repository. To clone it with all its submodules:
 
-    $ git clone --recursive https://github.com/grvcTeam/Firmware.git
-
-Add a this line to your .bashrc to setup Gazebo for SITL (remember we are assuming your workspace is catkin_ws, change it accordingly if yours is different):
-    
-    source ~/catkin_ws/src/grvcQuadrotor/platform/px4_bringup/scripts/setup_gazebo.bash ~/catkin_ws/src ~/catkin_ws/src/Firmware/build_posix_sitl_default
-
-Reload your bashrc
-
-    $ source ~/.bashrc
+```
+$ cd ~/catkin_ws/src
+$ git clone --recursive https://github.com/PX4/Firmware.git
+```
 
 Go to http://dev.px4.io/starting-installing-linux.html#installation and follow the section Installation instructions
 
 Build your directory, and the PX4 firmware for sitl
 
-    $ catkin_make
-    $ cd src/Firmware
-    $ make
-    $ make posix_sitl_default gazebo
+```
+$ cd ~/catkin_ws/src 
+$ catkin_make
+$ cd src/Firmware
+$ make
+$ make posix_sitl_default gazebo
+```
