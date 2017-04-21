@@ -47,7 +47,7 @@ Go to http://dev.px4.io/starting-installing-linux.html#installation and follow t
 Build your directory, and the **PX4** firmware for sitl
 
 ```
-$ cd ~/catkin_ws/src 
+$ cd ~/catkin_ws
 $ catkin_make
 $ cd src/Firmware
 $ make
