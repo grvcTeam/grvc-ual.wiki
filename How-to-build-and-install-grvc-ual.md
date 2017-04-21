@@ -35,16 +35,16 @@ $ git clone https://github.com/grvcTeam/grvc-ual.git
 
 ### Support simulation and SITL
 
-If you intend to use software in the loop with PX4 (for example, to simulate in gazebo), you also need the PX4 repository. To clone it with all its submodules:
+If you intend to use software in the loop with **PX4** (for example, to simulate in gazebo), you also need the **PX4** repository. To clone it with all its submodules:
 
 ```
 $ cd ~/catkin_ws/src
 $ git clone --recursive https://github.com/PX4/Firmware.git
 ```
 
-Go to http://dev.px4.io/starting-installing-linux.html#installation and follow the section Installation instructions
+Go to http://dev.px4.io/starting-installing-linux.html#installation and follow the section **Installation** instructions
 
-Build your directory, and the PX4 firmware for sitl
+Build your directory, and the **PX4** firmware for sitl
 
 ```
 $ cd ~/catkin_ws/src 
