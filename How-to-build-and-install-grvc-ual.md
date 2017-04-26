@@ -10,6 +10,10 @@ In order to use **grvc-ual**, you need a working installation of **ROS Kinetic**
 
 Before you can actually install the project, you need to install the following dependencies.
 
+* Eigen:
+
+   ``$ sudo apt-get install libeigen3-dev``
+
 * Mavros for the back end communication with Pixhawk:
 
    ``$ sudo apt-get install ros-kinetic-mavros ros-kinetic-mavros-extras``
