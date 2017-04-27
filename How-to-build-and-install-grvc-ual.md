@@ -64,6 +64,6 @@ You should be seeing a sitl simulation in gazebo, but this is not what we want a
 
 Congratulations, you have it all running!
 
-Now you can control this uav navigation through [QGroundControl](http://qgroundcontrol.com/) or using its [mavros](http://wiki.ros.org/mavros) interface. On top of this mavros interface, we have built a part of the uav_abstraction_layer package, have a look!
+Now you can control this uav navigation through [QGroundControl](http://qgroundcontrol.com/) or using its [mavros](http://wiki.ros.org/mavros) interface. On top of this mavros interface, we have built a part of the [uav_abstraction_layer package](https://github.com/grvcTeam/grvc-ual/tree/master/uav_abstraction_layer), have a look!
 
 
