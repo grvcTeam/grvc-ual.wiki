@@ -22,6 +22,10 @@ Before you can actually install the project, you need to install the following d
 
    ``$ sudo apt-get install ros-kinetic-joy``
 
+* For the px4 firmware:
+
+   ``$ sudo apt-get install python-jinja2`` 
+
 ### Creating your workspace
 The first thing you need for this is a catkin workspace. If you already have a workspace you wish to use to build the packages, skip to "Downloading the source". If not, follow the instructions in [Create a ROS Workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).
 
