@@ -2,11 +2,11 @@ grvc-ual allows you to control multiple UAVs in real or simulated experiments wi
 
 ## Launch files ##
 
- * [test_simulate.launch](https://github.com/grvcTeam/grvc-ual/blob/master/px4_bringup/launch/test_simulate.launch): launches up to 3 UAVs in _sitl_ simulation.
+ * [test_simulate.launch](https://github.com/grvcTeam/grvc-ual/blob/master/px4_bringup/launch/test_simulate.launch): launches up to 3 UAVs in _sitl_ simulation. UAVs can be controlled via mavros interface.
 
     `$ roslaunch px4_bringup test_simulate.launch`
 
- * [test_server.launch](https://github.com/grvcTeam/grvc-ual/blob/master/uav_abstraction_layer/launch/test_server.launch): launches up to 3 UAVs in _sitl_ simulation with UAL server.
+ * [test_server.launch](https://github.com/grvcTeam/grvc-ual/blob/master/uav_abstraction_layer/launch/test_server.launch): launches up to 3 UAVs in _sitl_ simulation with UAL server. UAVs can be also controlled through the ROS services provided by UAL server (take_off, land, go_to_waypoint, set_position_error, set_velocity).
 
     `$ roslaunch uav_abstraction_layer test_server.launch`
 
