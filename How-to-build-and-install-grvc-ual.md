@@ -24,7 +24,7 @@ Before you can actually install the project, you need to install the following d
 
 * For the px4 firmware:
 
-   ``$ sudo apt-get install python-jinja2`` 
+   ``$ sudo apt-get install protobuf-compiler python-jinja2`` 
 
 ### Creating your workspace
 The first thing you need for this is a catkin workspace. If you already have a workspace you wish to use to build the packages, skip to "Downloading the source". If not, follow the instructions in [Create a ROS Workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).
@@ -49,8 +49,6 @@ If you intend to use software in the loop with **PX4** (for example, to simulate
 $ cd ~/catkin_ws/src
 $ git clone --recursive https://github.com/PX4/Firmware.git
 ```
-
-Go to http://dev.px4.io/starting-installing-linux.html#installation and follow the section **Installation** instructions
 
 Build your directory, and the **PX4** firmware for sitl
 
