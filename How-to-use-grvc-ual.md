@@ -1,5 +1,7 @@
 grvc-ual allows you to control multiple UAVs in real or simulated experiments without prior knowledge of the specific autopilot. There some examples that you can run for testing the repo, and you can use the code of these examples to build your own apps using grvc-ual.
 
+There are different ways of using and interfacing with UAL, explained [here](https://github.com/grvcTeam/grvc-ual/wiki/UAL-interfaces).
+
 ## Launch files ##
 
  * [test_simulate.launch](https://github.com/grvcTeam/grvc-ual/blob/master/px4_bringup/launch/test_simulate.launch): launches up to 3 UAVs in _sitl_ simulation. UAVs can be controlled via mavros interface.
