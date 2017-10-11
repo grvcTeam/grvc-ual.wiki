@@ -48,6 +48,8 @@ If you intend to use software in the loop with **PX4** (for example, to simulate
 ```
 $ cd ~/catkin_ws/src
 $ git clone --recursive https://github.com/PX4/Firmware.git
+$ git checkout v1.6.3
+$ git submodule update --recursive
 ```
 
 Build your directory, and the **PX4** firmware for sitl
