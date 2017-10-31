@@ -53,7 +53,7 @@ $ git checkout -f v1.6.3
 $ git submodule update --recursive
 ```
 
-Build your directory, and the **PX4** firmware for sitl
+Build your directory, and the **PX4** firmware for sitl. In latest versions of ros-kinetic, before compiling it is needed to call `sudo geographiclib-get-geoids egm96-5`
 
 ```
 $ cd ~/catkin_ws
