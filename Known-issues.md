@@ -1,7 +1,7 @@
 
 ***
 
-* ### Protobuf version error
+* ### Protobuf version compile error
 `#error regenerate this file with a newer version of protoc`
 
 This error comes from having a protobuf version higher than 2.6.1, which was used to compile gazebo 7.0.0 messages. If `protoc --version` gives you 3.x.x, you need to install version 2.6.1:
