@@ -16,7 +16,7 @@ The UAL class is defined in [ual.h](https://github.com/grvcTeam/grvc-ual/blob/ma
 
 ## ROS interface
 
-The UAL class offers a ROS interface based on topics and services when it is created with the argument ``-ual_server=on``.
+The UAL class offers a ROS interface based on topics and services. It can be disabled if the param _ual_server_ is set to _off_.
 
 ### Topics
 
