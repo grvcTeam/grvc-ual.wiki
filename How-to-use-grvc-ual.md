@@ -12,6 +12,11 @@ There are different ways of using and interfacing with UAL, explained [here](htt
 
     `$ roslaunch uav_abstraction_layer test_server.launch`
 
+ * [test_light_simulation.launch](https://github.com/grvcTeam/grvc-ual/blob/master/uav_abstraction_layer/launch/test_light_simulation.launch): launches up to 3 UAVs in _light_ simulation with UAL server. UAVs can be controlled through the ROS services provided by UAL server (take_off, land, go_to_waypoint, set_position_error, set_velocity).
+
+    `$ roslaunch uav_abstraction_layer test_light_simulation.launch`
+
+
 ## ROS executables ##
 
  * [test_ual_interfaces.cpp](https://github.com/grvcTeam/grvc-ual/blob/master/uav_abstraction_layer/src/test_ual_interfaces.cpp): uses UAL class interface to perform a simple mission.
