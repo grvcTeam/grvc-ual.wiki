@@ -52,7 +52,7 @@ If you intend to use software in the loop with **PX4** (for example, to simulate
 $ cd ~/catkin_ws/src
 $ git clone --recursive https://github.com/PX4/Firmware.git
 $ cd Firmware
-$ git checkout -f v1.6.3
+$ git checkout -f v1.7.3
 $ git submodule update --recursive
 ```
 
@@ -68,7 +68,7 @@ $ make posix_sitl_default gazebo
 
 You should be seeing a sitl simulation in gazebo, but this is not what we want as it's not within ROS, so kill it and then...
 
-``$ roslaunch px4_bringup test_simulate.launch``
+``$ roslaunch uav_abstraction_layer test_server.launch``
 
 Congratulations, you have it all running!
 
