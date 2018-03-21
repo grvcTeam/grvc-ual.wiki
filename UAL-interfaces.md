@@ -11,7 +11,7 @@ The UAL class is defined in [ual.h](https://github.com/grvcTeam/grvc-ual/blob/ma
  * land(bool _blocking = true) -> Land on the current position
  * goToWaypoint(const Waypoint& _wp, bool _blocking = true) -> Go to the specified waypoint, following a straight line
  * setVelocity(const Velocity& _vel) -> Set velocities
- * setPositionError(const PositionError& _pos_error) -> Set position error control
+ * setHome() -> Set current pose as home
  * recoverFromManual() -> Recover from manual flight mode
 
 ## ROS interface
@@ -34,5 +34,5 @@ Each service provides access to each corresponding method.
  * uav_X/ual/land
  * uav_X/ual/go_to_waypoint
  * uav_X/ual/set_velocity
- * uav_X/ual/set_position_error
+ * uav_X/ual/set_home
  * uav_X/ual/recover_from_manual
