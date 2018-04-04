@@ -7,3 +7,5 @@ Welcome to the grvc-ual wiki!
  * [Known issues](https://github.com/grvcTeam/grvc-ual/wiki/Known-issues)
 
  * [UAL interfaces](https://github.com/grvcTeam/grvc-ual/wiki/UAL-interfaces)
+
+ * [Doxygen documentation](https://grvcteam.github.io/grvc-ual/index.html)
