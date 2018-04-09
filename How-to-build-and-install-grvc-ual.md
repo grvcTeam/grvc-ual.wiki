@@ -40,7 +40,6 @@ The **grvc-ual** repository contains a folder with a set of packages. These pack
 
 ```
 $ cd ~/catkin_ws/src
-$ git clone https://github.com/grvcTeam/grvc-utils.git
 $ git clone https://github.com/grvcTeam/grvc-ual.git
 ```
 
