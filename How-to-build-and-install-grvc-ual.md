@@ -19,6 +19,7 @@ Before you can actually install the project, you need to install the following d
    ``$ sudo apt-get install ros-kinetic-mavros ros-kinetic-mavros-extras``
 
 * For geodesic transformations:
+
    ``$ sudo apt-get install ros-kinetic-geodesy``
 
 * If you want to use the joystick:
