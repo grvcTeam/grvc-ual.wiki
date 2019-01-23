@@ -10,42 +10,27 @@ In order to use **grvc-ual**, you need a working installation of **ROS Kinetic**
 
 Before you can actually install the project, you need to install the following dependencies.
 
-* Eigen:
-
-   ``$ sudo apt-get install libeigen3-dev``
-
-* Mavros for the back end communication with Pixhawk:
-
-   ``$ sudo apt-get install ros-kinetic-mavros ros-kinetic-mavros-extras``
-
-* For geodesic transformations:
-
-   ``$ sudo apt-get install ros-kinetic-geodesy``
-
-* If you want to use the joystick:
-
-   ``$ sudo apt-get install ros-kinetic-joy``
-
-* For the px4 firmware:
-
-   ```
-   $ sudo apt-get install protobuf-compiler python-jinja2
-   $ sudo pip install numpy toml
-   ``` 
+   ``$ sudo apt-get install libeigen3-dev ros-kinetic-mavros ros-kinetic-mavros-extras ros-kinetic-geodesy ros-kinetic-joy``
 
 ### Creating your workspace
-The first thing you need for this is a catkin workspace. If you already have a workspace you wish to use to build the packages, skip to "Downloading the source". If not, follow the instructions in [Create a ROS Workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).
+The first thing you need for this is a catkin workspace. If you already have a workspace you wish to use to build the packages, skip to "Downloading and compiling the source". If not, follow the instructions in [Create a ROS Workspace](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).
 
 We will assume you are creating your workspace in the **~/catkin_ws** folder.
 
-### Downloading the source
+### Downloading and compiling the source
 
-The **grvc-ual** repository contains a folder with a set of packages. These packages need to reside in the src folder of your catkin workspace. You will also need packages from **grvc-utils**. To clone the repositories into the right place:
+The **grvc-ual** repository contains a folder with a set of packages. These packages need to reside in the src folder of your catkin workspace. Follow this instructions to correctly download and compile the source:
 
 ```
 $ cd ~/catkin_ws/src
 $ git clone https://github.com/grvcTeam/grvc-ual.git
+$ cd ~/catkin_ws
+$ catkin build
 ```
+
+
+***
+
 
 ### Support simulation and SITL
 
@@ -59,11 +44,18 @@ $ git checkout -f v1.7.3
 $ git submodule update --recursive
 ```
 
+Extra dependencies for PX4:
+
+```
+$ sudo apt-get install protobuf-compiler python-jinja2
+$ sudo pip install numpy toml
+``` 
+
 Build your directory, and the **PX4** firmware for sitl. In latest versions of ros-kinetic, before compiling it is needed to call `sudo geographiclib-get-geoids egm96-5`
 
 ```
 $ cd ~/catkin_ws
-$ catkin_make
+$ catkin build
 $ cd src/Firmware
 $ make
 $ make posix_sitl_default gazebo
@@ -79,7 +71,7 @@ Now you can control this uav navigation through [QGroundControl](http://qgroundc
 
 ### QGroundControl
 
-In order to use QGroundControl, we need to do this:
+In order to use QGroundControl with a radio telemetry connection, we need to do this:
 ```
 $ sudo usermod -a -G dialout $USER
 $ sudo apt-get remove modemmanager
