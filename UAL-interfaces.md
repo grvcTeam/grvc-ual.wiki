@@ -15,7 +15,7 @@ The UAL class is defined in [ual.h](https://github.com/grvcTeam/grvc-ual/blob/ma
  * ``setVelocity(const Velocity& _vel)`` Set velocities
  * ``setHome(bool set_z = false)`` Set current pose as home. Set x, y and optionally z to zero.
  * ``recoverFromManual()`` Recover from manual flight mode
- * ``state()`` -> Get current system state: ``UNINITIALIZED``, ``LANDED_DISARMED``, ``LANDED_ARMED``, ``TAKING_OFF``, ``FLYING_AUTO``, ``FLYING_MANUAL``, ``LANDING``.
+ * ``state()`` Get current system state: ``UNINITIALIZED``, ``LANDED_DISARMED``, ``LANDED_ARMED``, ``TAKING_OFF``, ``FLYING_AUTO``, ``FLYING_MANUAL``, ``LANDING``.
 
 
 ## ROS interface
