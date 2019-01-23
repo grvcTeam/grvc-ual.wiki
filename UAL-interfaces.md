@@ -6,13 +6,17 @@ The UAL class is defined in [ual.h](https://github.com/grvcTeam/grvc-ual/blob/ma
 
  * pose() -> Get the latest pose estimation of the robot
  * velocity() -> Get the latest velocity estimation of the robot
+ * odometry() -> Get the latest odometry estimation of the robot
  * transform() -> Get the latest transform estimation of the robot
  * takeOff(double _height, bool _blocking = true) -> Perform a take off maneuver
  * land(bool _blocking = true) -> Land on the current position
- * goToWaypoint(const Waypoint& _wp, bool _blocking = true) -> Go to the specified waypoint, following a straight line
+ * setPose(const PoseStamped& _pose) -> Set the specified pose as a reference to position control
+ * goToWaypoint(const Waypoint& _wp, bool _blocking = true) -> Go to the specified waypoint smoothly, following a straight line
  * setVelocity(const Velocity& _vel) -> Set velocities
- * setHome() -> Set current pose as home
+ * setHome(bool set_z = false) -> Set current pose as home. Set x, y and optionally z to zero.
  * recoverFromManual() -> Recover from manual flight mode
+ * state() -> Get current system state: UNINITIALIZED, LANDED_DISARMED, LANDED_ARMED, TAKING_OFF, FLYING_AUTO, FLYING_MANUAL, LANDING.
+
 
 ## ROS interface
 
@@ -20,19 +24,19 @@ The UAL class offers a ROS interface based on topics and services. It can be dis
 
 ### Topics
 
-Each topic publishes periodically (10Hz) the information got from the corresponding methods.
+Each topic publishes periodically (at parameter _~pub_rate_, that defaults to 30Hz) the information got from the corresponding methods.
 
- * uav_X/ual/pose
- * uav_X/ual/velocity
+ * ual/pose
+ * ual/velocity
  * /tf
 
 ### Services
 
 Each service provides access to each corresponding method.
 
- * uav_X/ual/take_off
- * uav_X/ual/land
- * uav_X/ual/go_to_waypoint
- * uav_X/ual/set_velocity
- * uav_X/ual/set_home
- * uav_X/ual/recover_from_manual
+ * ual/take_off
+ * ual/land
+ * ual/go_to_waypoint
+ * ual/set_velocity
+ * ual/set_home
+ * ual/recover_from_manual
