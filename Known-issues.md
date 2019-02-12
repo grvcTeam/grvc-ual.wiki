@@ -1,3 +1,8 @@
+***
+
+* ### Mavros node crashes with segmentation fault
+
+We don't know exactly which version of Mavros causes this and why, but updating to 0.28.0 fix the issue.
 
 ***
 
