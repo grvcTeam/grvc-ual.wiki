@@ -60,11 +60,11 @@ $ sudo geographiclib-get-geoids egm96-5
 And then:
 
 ```
-$ cd ~/catkin_ws
-$ catkin build
-$ cd src/Firmware
+$ cd ~/catkin_ws/src/Firmware
 $ make
 $ make posix_sitl_default gazebo
+$ cd ~/catkin_ws
+$ catkin build
 ```
 
 You should be seeing a sitl simulation in gazebo, but this is not what we want as it's not within ROS, so kill it and then...
