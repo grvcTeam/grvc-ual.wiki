@@ -51,7 +51,13 @@ $ sudo apt-get install protobuf-compiler python-jinja2
 $ sudo pip install numpy toml
 ``` 
 
-Build your directory, and the **PX4** firmware for sitl. In latest versions of ros-kinetic, before compiling it is needed to call `sudo geographiclib-get-geoids egm96-5`
+Build your directory, and the **PX4** firmware for sitl. In latest versions of ros-kinetic, before compiling it is needed to call: 
+
+```
+$ sudo geographiclib-get-geoids egm96-5
+```
+
+And then:
 
 ```
 $ cd ~/catkin_ws
