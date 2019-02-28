@@ -47,7 +47,7 @@ $ git submodule update --recursive
 Extra dependencies for PX4:
 
 ```
-$ sudo apt-get install protobuf-compiler python-jinja2
+$ sudo apt-get install protobuf-compiler python-jinja2 python-pip
 $ sudo pip install numpy toml
 ``` 
 
