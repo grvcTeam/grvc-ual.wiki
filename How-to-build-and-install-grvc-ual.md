@@ -25,9 +25,14 @@ The **grvc-ual** repository contains a folder with a set of packages. These pack
 $ cd ~/catkin_ws/src
 $ git clone https://github.com/grvcTeam/grvc-ual.git
 $ cd ~/catkin_ws
-$ catkin build
+$ catkin_make
 ```
 
+In latest versions of ros-kinetic, before compiling it is needed to call: 
+
+```
+$ sudo geographiclib-get-geoids egm96-5
+```
 
 ***
 
@@ -51,21 +56,18 @@ $ sudo apt-get install protobuf-compiler python-jinja2 python-pip
 $ sudo pip install numpy toml
 ``` 
 
-Build your directory, and the **PX4** firmware for sitl. In latest versions of ros-kinetic, before compiling it is needed to call: 
+Compiling PX4:
 
 ```
-$ sudo geographiclib-get-geoids egm96-5
-```
-
-And then:
-
-```
+$ cd ~/catkin_ws
+$ catkin_make
 $ cd ~/catkin_ws/src/Firmware
 $ make
 $ make posix_sitl_default gazebo
 $ cd ~/catkin_ws
-$ catkin build
+$ catkin_make
 ```
+*It may ask you for updating the subrepositories. If that happens, select 'u' and continue.
 
 You should be seeing a sitl simulation in gazebo, but this is not what we want as it's not within ROS, so kill it and then...
 
