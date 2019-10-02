@@ -59,10 +59,11 @@ $ sudo pip install numpy toml
 Compiling PX4:
 
 ```
+$ cd ~/catkin_ws/src/Firmware
+$ make
 $ cd ~/catkin_ws
 $ catkin_make
 $ cd ~/catkin_ws/src/Firmware
-$ make
 $ make posix_sitl_default gazebo
 $ cd ~/catkin_ws
 $ catkin_make
