@@ -27,6 +27,7 @@
           sudo cp AirLib/include/* /usr/local/include/AirSim/ -R
           sudo mkdir -p /usr/local/include/AirSim/deps
           sudo cp AirLib/deps/* /usr/local/include/AirSim/deps -R
-          sudo sed -i '12s/.*/#include "Eigen\/Dense"/' /usr/local/include/AirSim/common/VectorMath.hpp
+          sudo cp AirLib/deps/eigen3/Eigen /usr/local/include/AirSim/common/ -R
+
           ```
 ### Usage
