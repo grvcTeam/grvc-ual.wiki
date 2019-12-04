@@ -17,7 +17,7 @@
           ./setup.sh
           ./build.sh
           ```
-     * Install AirSim:
+     * Install AirSim, keep in the AirSim folder:
           ```
           sudo mkdir -p /usr/local/lib/AirSim
           sudo cp AirLib/lib/libAirLib.a /usr/local/lib/AirSim/
