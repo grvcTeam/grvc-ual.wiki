@@ -31,3 +31,5 @@
 
           ```
 ### Usage
+
+* Download or prepare a custom map in Unreal environment.
