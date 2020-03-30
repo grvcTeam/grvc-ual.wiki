@@ -12,4 +12,6 @@ $ cd ~/catkin_ws
 $ catkin_make
 ```
 
-You should be seeing a SITL simulation in Gazebo, but this is not what we want as it's not within ROS, so kill it and then...
+You should be seeing a SITL simulation in Gazebo, but this is not what we want as it's not within ROS, so kill it and continue.
+
+If you also want to use the simulation models provided by PX4 you can follow the installation instructions in [dev.px.io](https://dev.px4.io/v1.10/en/simulation/multi-vehicle-simulation.html). It should still work with UAL.
