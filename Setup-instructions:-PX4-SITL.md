@@ -1,3 +1,5 @@
+> UAL versions from v4.0 support PX4 v1.10.*
+
 If you intend to use software in the loop with **PX4** (for example, to simulate in Gazebo), you also need the **PX4** repository. Follow the instruction to install it:
 ```
 $ sudo apt install libgstreamer1.0-dev
