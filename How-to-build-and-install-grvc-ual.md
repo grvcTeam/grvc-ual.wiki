@@ -27,6 +27,8 @@ $ catkin_make
 
 If you are here, everything is ready. In case of problems, you should check our [known issues](https://github.com/grvcTeam/grvc-ual/wiki/Known-issues) page or [create a new issue](https://github.com/grvcTeam/grvc-ual/issues) on GitHub.
 
+***
+
 ## Detailed setup
 
 In case you prefer to know the details or if you are new to Linux and ROS, follow these instructions.
@@ -58,6 +60,8 @@ $ catkin_make
 ```
 
 The main objective of the `configure.py` script is to put CATKIN_IGNORE files in the backends that you won't use. Thus, you can use the script or directly create those CATKIN_IGNORE files manually.
+
+***
 
 ## Specific backend dependencies
 
