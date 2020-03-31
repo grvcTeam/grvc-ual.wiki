@@ -83,6 +83,8 @@ $ sudo usermod -a -G dialout $USER
 $ sudo apt remove modemmanager
 ```
 
+If you want to use the PX4 SITL simulations, follow [these instructions](https://github.com/grvcTeam/grvc-ual/wiki/Setup-instructions:-PX4-SITL) to install and configure the required software.
+
 ### UE (Unreal Engine - Airsim)
 * Request permission to clone Unreal Engine [tutorial](https://www.unrealengine.com/en-US/ue4-on-github).
 * Download and install UnrealEngine:
