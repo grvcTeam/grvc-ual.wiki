@@ -1,7 +1,7 @@
 There are no binary distributions for **grvc-ual**, so you need to download the source and build it yourself.
 In order to use **grvc-ual**, you need a working installation of **ROS Melodic**. Refer to [this site](http://wiki.ros.org/melodic/Installation/Ubuntu) for installing it. All development is tested in Ubuntu 18.04. We will assume you have your ROS workspace in the **~/catkin_ws** folder.
 
-> UAL versions prior to v4.0 are tested in Ubuntu 16.04 and ROS Kinetic.
+> UAL versions prior to v3.1 are tested in Ubuntu 16.04 and ROS Kinetic.
 
 ## Quick setup
 
