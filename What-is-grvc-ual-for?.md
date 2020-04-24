@@ -18,8 +18,8 @@ UAL defines a [common interface](https://github.com/grvcTeam/grvc-ual/wiki/UAL-i
 
 * **ual_backend_gazebo_light** - Backend for simulation only, with a very simplified dynamic model.
 
-* **ual_backend_crazyflie** - Backend for the Crazyflie autopilot.
-
 * **ual_backend_dji_ros** - Backend for the DJI ROS SDK.
+
+* **ual_backend_crazyflie** - Backend for the Crazyflie autopilot.
 
 * **ual_backend_ue** - Backend for simulations using Unreal Engine with Airsim plugin.
