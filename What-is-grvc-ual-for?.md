@@ -2,7 +2,7 @@ UAL stands for UAV Abstraction Layer. **grvc-ual** provides a set of tools to si
 
 UAL defines a [common interface](https://github.com/grvcTeam/grvc-ual/wiki/UAL-interfaces) for every supported autopilot. For each supported autopilot (or protocol) there is a **backend** which implements the specific communications and configurations.
 
-**grvc-ual** repository has 4 ROS packages:
+**grvc-ual** repository has 10 ROS packages:
 
 * **px4_bringup** - Scripts and configurations to easily run connections with PX4 autopilots through [mavros](https://wiki.ros.org/mavros) and simulations with multiple UAVs.
 
