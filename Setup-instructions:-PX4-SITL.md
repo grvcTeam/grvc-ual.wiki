@@ -2,7 +2,8 @@
 
 If you intend to use software in the loop with **PX4** (for example, to simulate in Gazebo), you also need the **PX4** repository. Follow the instruction to install it:
 ```
-$ sudo apt install libgstreamer1.0-dev
+$ sudo apt install libgstreamer1.0-dev python-jinja2 python-pip
+$ pip install numpy toml
 $ cd ~/catkin_ws/src
 $ git clone https://github.com/PX4/Firmware.git
 $ cd Firmware
